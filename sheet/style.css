@@ -1,0 +1,264 @@
+	
+	body{
+		margin:0;
+		 font-family: "Saira Extra Condensed", sans-serif;
+	}
+	
+	.container {
+    margin: 0 auto;
+    width: 100%;
+    max-width: 1200;
+}
+	img{
+			border-radius:50%;
+			height:160px;
+			width:160px;
+			border: .5rem solid rgba(255,255,255,.2);
+			margin-top:40px;
+	}
+	li {
+    list-style-type: none;
+    padding-bottom: 18
+	px;
+	font-size:20px;
+}
+	a{
+		text-decoration:none;
+	}
+	div.box1 {
+    background-color: #bd5d38;
+	display:flex;
+	flex-direction:column;
+	justify-content:center;
+	align-items:center;
+	height:650px;
+	position: fixed;
+	width:250px;
+	
+	}
+	section.box2 {
+    display: grid;
+    
+	
+    }
+	a{
+		color: rgba(255, 255, 255, .5);
+		font-size:22px;
+	}
+	a:hover{
+		color:white;
+	}
+	ul.fifteen{
+    padding-top: 20px;
+	padding-right:18px;
+	padding-bottom:25px;
+	text-align:center;
+	}
+	
+h1 {
+    font-family: "Saira Extra Condensed", sans-serif;
+    color: #342a40;
+    font-size: 90px;
+    margin-bottom: 0px;
+}
+
+	span.head{
+		color:#bd5d38;
+		padding-left:10px;
+	}
+div.box5 {
+    display: flex;
+    flex-direction: column;
+   
+    margin-top: 15px;
+    padding-top: 15px;
+    padding-left: 10rem;
+    margin-left: 10rem;
+	margin-right:15px;
+	margin-bottom:25px;
+}
+div.pic {
+    display: flex;
+    flex-direction: columns;
+    column-gap: 15px;
+    padding-top: 20px;
+}
+	i.fa-facebook-f {
+    font-size: 25px;
+    background-color: #343a40;
+    border-radius: 50%;
+    height: 40px;
+    width: 40px;
+    color: #FFF;
+	display:flex;
+	justify-content:center;
+	align-items:center;
+}
+	i.fa-twitter{
+		font-size:25px;
+		background-color: #343a40;
+    border-radius: 50%;
+    height: 40px;
+    width: 40px;
+    color: #FFF;
+	display:flex;
+	justify-content:center;
+	align-items:center;
+	}
+	i.fa-linkedin-in{
+		font-size:25px;
+		background-color: #343a40;
+    border-radius: 50%;
+    height: 40px;
+    width: 40px;
+    color: #FFF;
+	display:flex;
+	justify-content:center;
+	align-items:center;
+	}
+	i.fa-github{
+		font-size:25px;
+		background-color: #343a40;
+    border-radius: 50%;
+    height: 40px;
+    width: 40px;
+    color: #FFF;
+	display:flex;
+	justify-content:center;
+	align-items:center;
+	}
+	i.fa-facebook-f:hover{
+		background-color:#bd5d38;
+	}
+	i.fa-twitter:hover{
+		background-color:#bd5d38;
+	}
+	i.fa-linkedin-in:hover{
+		background-color:#bd5d38;
+	}
+	i.fa-github:hover{
+		background-color:#bd5d38;
+	}
+	a.para {
+    color: #bd5d38;
+	}
+	a.para:hover{
+		color:#824027;
+		border-bottom:2px solid #824027;
+	}
+	
+	p.para2{
+		margin-top:0px;
+		color:#868e96;
+		font-size:22px;
+		 font-family: "Saira Extra Condensed", sans-serif;
+	}
+	p.para3{
+		color:#868e96;
+		font-size:20px;
+		padding-right:30px;
+	}
+	p.para4 {
+    color: #868e96;
+    font-size: 20px;
+    padding-right: 40%;
+}
+	div.pic1{
+		display:flex;
+	justify-content:center;
+	align-items:center;
+	}
+	div.box11 {
+    display: flex;
+    justify-content: space-between;
+}
+	h2 {
+    font-size: 45px;
+}
+
+h2 {
+    color: #343a40;
+}
+	span.second {
+    color: #bd5d38;
+    font-size: 20px;
+    margin-right: 20px;
+}
+	section.third {
+    padding-left: 15rem;
+}
+	h3 {
+    color: #343a40;
+    font-size: 30px;
+    margin-bottom: 0px;
+}
+	
+	Footer{
+		margin-left:15rem;
+	}
+	div.nine{
+		font-size:30px;
+	}
+	h2.ing{
+		margin-left:15rem;
+	}
+	span.foot {
+    color: #868e96;
+    font-size: 25px;
+    text-transform: uppercase;
+}
+	div.nine {
+    color: #868e96;
+    display: flex;
+    gap: 20px;
+    font-size: 35px;
+	margin-block:20px;
+}
+	i.fa-trophy{
+		font-size:15px;
+		color:#ffc107;
+	}
+	ul{
+		color:#868e96;
+	}
+	
+span.four{
+    color: #868e96;
+	font-size:22px;
+}
+	i.fa-html5:hover{
+		color:#bd5d38;
+	}
+	i.fa-css3-alt:hover{
+		color:#bd5d38;
+	}
+	i.fa-js:hover{
+		color:#bd5d38;
+	}
+	i.fa-sass:hover{
+		color:#bd5d38;
+	}
+	i.fa-less:hover{
+		color:#bd5d38;
+	}
+	i.fa-bootstrap:hover{ss
+		color:#bd5d38;
+	}
+	i.fa-wordpress:hover{
+		color:#bd5d38;
+	}
+	i.fa-grunt:hover{
+		color:#bd5d38;
+	}
+	i.fa-gulp:hover{
+		color:#bd5d38;
+	}
+	i.fa-npm:hover{
+		color:#bd5d38;
+	}
+	span.sixteen{
+ color: #868e96;
+	font-size:22px;
+	}
+	
+	
